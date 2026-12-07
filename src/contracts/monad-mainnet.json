@@ -372,6 +372,20 @@
         "simplePositionManager": "0x99716B8C5e112ef2C07D90131aD2a06F348E2636"
       }
     },
+    "PT-reUSD-20MAY2027 | USDC": {
+      "address": "0xE07D829f9FC3D10d2581BD2626f5e2C8Fc0124A8",
+      "tokens": {
+        "PT-reUSD-20MAY2027": "0x1E04068D66EE80b6af19c1713e3efF4bE440A5A1",
+        "USDC": "0xcc9D0efcBbe8ad69478e4DD9c24352d7f4b3F8cd"
+      },
+      "irms": {
+        "PT-reUSD-20MAY2027": "0x2F1EA0a12fE6e0C94663100BBeB170335e3A44Fa",
+        "USDC": "0x370Cde7c58d06850e0474f41ad43E6ac36a65a24"
+      },
+      "plugins": {
+        "simplePositionManager": "0x44B3A2148dfc5ec4EC09D3c79D8eE40540c0D89F"
+      }
+    },
     "strUSD | AUSD": {
       "address": "0x3b085337249722F192061CA371eB50c6e56F51e9",
       "tokens": {
