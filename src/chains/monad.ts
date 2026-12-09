@@ -53,6 +53,7 @@ export const mainnet: ChainConfig = {
         'PT-AUSD-17DEC2026',
         'PT-USDat-14JAN2027',
         'PT-reUSD-10DEC2026',
+        'PT-reUSD-20MAY2027',
         'aprMON'
     ],
     excluded_zap_addresses: [
@@ -65,6 +66,7 @@ export const mainnet: ChainConfig = {
         "0x8B562578b2f9Aa8C14cCda3c5d6CBCEaD3B06a57" as address, // PT-AUSD-17DEC2026
         "0xa08a69ab9dd3b04d0992bc7afb2c0b907bbdc147" as address, // PT-USDat-14JAN2027
         "0xBb0dCdD5f0159C3D51D8BcE7d84F1b9fA390ef09" as address, // PT-reUSD-10DEC2026
+        "0x217EF6D9B7C9d99e9086E8394245e87325404cF0" as address, // PT-reUSD-20MAY2027
         "0x0c65A0BC65a5D819235B71F554D210D3F80E0852" as address, // aprMON
     ],
 };
