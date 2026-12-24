@@ -13,6 +13,7 @@
   "ProtocolManager-Yuzu-Pause": "0xB68F32416471a6f7a5753BA9e5baE5710219C3A4",
   "ProtocolManager-Reservoir-IRM-Pause": "0x1Cfeaa998b271228c6f4E090B8E5A007a08C38Cc",
   "ProtocolManager-Valos-IRM-Pause": "0x78787837238c4a8798b582AB84E98065242F2D5C",
+  "ProtocolManager-Tori-Pause": "0x1994c4c627eB075cbc20fEa3aB8Ac8Dc65aF1C8D",
   "adaptors": {
     "ChainlinkAdaptor": "0x42B318abFDE82a43B3685eB65a5863B9367B22e1",
     "RedstoneClassicAdaptor": "0x4d48676f7B407A7715E84862dbA42b276B8851aE"
